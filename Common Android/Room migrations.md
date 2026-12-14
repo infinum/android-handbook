@@ -1,4 +1,4 @@
-# Database migrations
+## Database migrations
 
 Schema migrations, or database migrations, refer to the management of incremental changes of database schemas. A migration is performed on a database whenever it is necessary to update or revert that database's schema to some newer or older version. When a user updates to the latest version of your app, you don't want them to lose all of their existing data.
 
@@ -19,7 +19,7 @@ So, your app has some sort of a database in it. Is it mandatory to write migrati
 4. Corrupted data
 5. Modifying data types
 
-# Making it work in Room
+## Making it work in Room
 
 If you're wondering how things worked before Room, look [here](https://riggaroo.dev/android-sqlite-database-use-onupgrade-correctly/) to find out how it's done directly through the SQLite API.
 
@@ -117,7 +117,7 @@ Before we move on, let's go over the things that might kill your app one more ti
 3. **DB version number** = Don't forget to increment the DB version when you make changes to entities
 4. **Indexes** = When writing migration queries, don't forget to update the indexes too
 
-# Testing, testing, one, two
+## Testing, testing, one, two
 
 Migrations aren't trivial to write, and failure to write them properly could cause a crash in your app. Even more worrying, it could work just fine, but you could lose precious data in the migration process. To preserve your app's stability, you should test your migrations beforehand. 
 
@@ -227,7 +227,7 @@ fun startInVersion2() {
 
 One more thing to do - test a fresh app install, which creates a new database matching the latest version. We don't test the actual migration here, just if the newest DB version behaves correctly. This time, the newest version of the database is created, data is inserted and the latest version is fetched again, with all migrations activated. The data is validated and the test is complete.
 
-# Resources
+## Resources
 
 For more info, check out some of these resources:
 
