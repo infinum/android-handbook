@@ -29,7 +29,7 @@ There are six steps to follow in order to setup Charles.
 
 2. Connect the device to the same network as your laptop is on (not a network which blocks proxies).
 
-3. Modify the the WiFi connection on your device to use a proxy. It differs from device to device but it can go something like this: Long press on your wifi connection > Change/Adjust wifi > Show advanced settings > Proxy > Manually
+3. Modify the WiFi connection on your device to use a proxy. It differs from device to device but it can go something like this: Long press on your wifi connection > Change/Adjust wifi > Show advanced settings > Proxy > Manually
 There you need to set yor proxy host IP address (which is your laptop IP address, on Charles - Help > Local IP address) and you need to set the port number (for example 8888)
 
 4. In Charles go to Proxy > SSL Proxying Settings > Add your host `most-awesome-api-ever.com` and port *.*
